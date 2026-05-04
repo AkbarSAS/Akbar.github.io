@@ -1,12 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
-    <title>Document</title>
+    <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Big Planetarium – The Milky Way</title>
+        <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <h1> Hello World </h1>
-    <h2> Welcome </h2>
+
+    <canvas id="star-canvas" aria-hidden="true"></canvas>
+
+    <nav aria-label="Main navigation">
+        <div class="nav-logo">Big <span>Planetarium</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="#milkyway">Milky Way</a></li>
+            <li><a href="earth.html">Earth</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-nebula"></div>
+        <h1 class="hero-title">Welcome to the<br><span class="highlight">Milky Way</span></h1>
+        <p class="hero-sub">Take a cinematic journey across our galaxy, spanning 100,000 light years of wonder.</p>
+        <a href="#milkyway" class="hero-btn">Begin Exploring</a>
+        <div class="hero-scroll">
+            <span class="arrow">↓</span>
+            <span>Scroll</span>
+        </div>
+    </header>
+
+    <section id="milkyway" class="overview">
+        <video class="overview-img" autoplay muted loop playsinline>
+            <source src="image/milkyway_video.mp4" type="video/mp4">
+        </video>
+
+        <div class="overview-text">
+            <p class="section-label">Galaxy Overview</p>
+            <h2 class="section-title">Our Home in the Cosmos</h2>
+            <p class="section-body">
+                The Milky Way is a barred spiral galaxy 100,000 light-years across containing
+                100–400 billion stars. Our Solar System orbits in the Orion Arm, 26,000 light-years from center.
+            </p>
+        </div>
+    </section>
+
+    <div class="stats">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <span class="stat-num">100K</span>
+                <span class="stat-label">Light-Years Wide</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">400B</span>
+                <span class="stat-label">Stars</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">13.6B</span>
+                <span class="stat-label">Years Old</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">4M</span>
+                <span class="stat-label">Black Hole</span>
+            </div>
+        </div>
+    </div>
+
+    <section class="hscroll-section">
+        <div class="hscroll-header">
+            <p class="section-label">Fascinating Facts</p>
+            <h2 class="section-title">Things You Need to Know</h2>
+        </div>
+
+        <div class="hscroll-track-wrap" tabindex="0">
+            <div class="hscroll-track">
+
+                <article class="fact-card">
+                    <h3 class="fact-title">Spiral Structure</h3>
+                    <p class="fact-text">The Milky Way is a barred spiral galaxy with four sweeping arms extending from
+                        its central bar.</p>
+                </article>
+
+                <article class="fact-card">
+                    <h3 class="fact-title">Galactic Halo</h3>
+                    <p class="fact-text">A vast, invisible halo of dark matter surrounds the Milky Way and contains
+                        extremely ancient stellar populations.
+                    </p>
+                </article>
+
+                <article class="fact-card">
+                    <h3 class="fact-title">Star Formation</h3>
+                    <p class="fact-text">Around one or two new stars form each year inside dense molecular clouds known
+                        as stellar nurseries.</p>
+                </article>
+
+                <article class="fact-card">
+                    <h3 class="fact-title">High-Speed Orbit</h3>
+                    <p class="fact-text">Our Solar System travels rapidly through the Milky Way, completing a full
+                        galactic orbit over immense timescales.</p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="planets-section" id="planets">
+        <div class="planets-header">
+            <h2 class="section-title">Explore Earth</h2>
+        </div>
+
+        <div class="planets-grid">
+            <div class="planet-card" onclick="location.href='earth.html'" tabindex="0">
+                <div class="planet-emoji">🌍</div>
+                <div class="planet-name">Earth</div>
+                <div class="planet-type">Terrestrial</div>
+                <span class="explore-tag">Explore →</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>&copy; 2026 Big Planetarium · Bristol, UK</footer>
+
+    <script src="script.js"></script>
 </body>
+
 </html>
